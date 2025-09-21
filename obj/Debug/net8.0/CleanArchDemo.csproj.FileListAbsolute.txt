@@ -31,3 +31,4 @@ C:\Users\hasa_\CleanArchDemo\obj\Debug\net8.0\refint\CleanArchDemo.dll
 C:\Users\hasa_\CleanArchDemo\obj\Debug\net8.0\CleanArchDemo.pdb
 C:\Users\hasa_\CleanArchDemo\obj\Debug\net8.0\CleanArchDemo.genruntimeconfig.cache
 C:\Users\hasa_\CleanArchDemo\obj\Debug\net8.0\ref\CleanArchDemo.dll
+C:\Users\hasa_\CleanArchDemo\obj\Debug\net8.0\CleanArchDemo.sourcelink.json

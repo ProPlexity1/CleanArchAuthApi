@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CleanArchDemo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+87ff17852e29055c3327a48d02c939ba791a19d5")]
 [assembly: System.Reflection.AssemblyProductAttribute("CleanArchDemo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CleanArchDemo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
